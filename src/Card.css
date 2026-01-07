@@ -1,0 +1,54 @@
+#container{
+    margin: 10px;
+    padding: 10px;
+    
+    box-shadow: h-offset v-offset blur spread color(srgb red green blue);
+    display :flex;
+    justify-content: center;
+
+}
+
+#card{
+    width:80vw;
+    margin:10px;
+    padding:10px;
+    border:2px solid black;
+}
+
+.box{
+    margin:10px;
+    padding:10px;
+    display:flex;
+    justify-content: center;
+    background-color: rgb(214, 230, 178);
+}
+
+img{
+    width: 200px;
+    height:200px;
+    border-radius: 100px;
+    margin-right: 10rem;
+}
+
+#name{
+    
+    margin-right: 5rem;
+    padding-top: 4rem;
+}
+#repos{
+    display:flex;
+    justify-content: center;
+}
+.repo{
+    margin:20px;
+    padding :20px;
+}
+h4{
+    margin:10px;
+    padding:10px;
+    border:2px solid black;
+    border-radius: 20px;
+}
+li{
+    list-style: none;
+}
