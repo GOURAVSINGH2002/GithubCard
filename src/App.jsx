@@ -25,10 +25,10 @@ function Section({username}){
   if(error) return <p>Error:{error}</p>
   if (!data) return null;
   return(
-    <>
+    <div className="flex justify-center items-center" >
     
-    <Card username={data.login} profileurl={data.avatar_url} reposurl={data.repos_url} createdate={data.created_at} lastupdated={data.updated_at} ></Card>
-    </>
+    <Card username={data.login} profileurl={data.avatar_url} reposurl={data.public_repos} followers={data.followers} following={data.following} createdate={data.created_at} lastupdated={data.updated_at} name={data.name}></Card>
+    </div>
   )
 }
 
@@ -40,11 +40,12 @@ function App(){
     setname(ref.current.value);
   }
   return(
-    <>
-    <input ref={ref} type="text" placeholder="Enter your username"></input>
-    <button onClick={handlebutton}>Show</button>
-    {name?<Section username={name}/> :null}
-    </>
+    <div className='p-2'>
+    <input  className=' border rounded-2xl mx-[20px] px-5' ref={ref} type="text" placeholder="Enter your username"></input>
+    <button className=' border rounded-2xl px-5 bg-blue-400 'onClick={handlebutton}>Show</button>
+    <Section username={name}/>
+    {/* {name?<Section username={name}/> :null} */}
+    </div>
   )
 
 }
